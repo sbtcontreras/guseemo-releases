@@ -29,7 +29,8 @@ El draft, la partida y lo que viene después, en una sola ventana al lado del ju
 ## Una ventana para cada momento
 
 Guseemo sigue al cliente de LoL y cambia de vista sola: no hay que buscar nada mientras eliges, juegas o miras cómo te
-fue. Del cliente y de la partida **solo lee, nunca escribe**: no elige, no banea, no importa runas ni objetos.
+fue. En el cliente **solo escribe tus runas, tus hechizos y tu build en la tienda**, al confirmar tu campeón o cuando tú lo
+pidas; en Ajustes eliges cuáles, o ninguno. Lo demás solo lo lee: nunca elige, banea, acepta la partida ni compra.
 
 <table>
   <tr>
@@ -153,9 +154,9 @@ Para esto, el servicio de Guseemo conoce una huella de tu PC (que no deja saber 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <b>👁️ Solo lee</b><br>
-      Usa las interfaces locales que el cliente y el juego ofrecen a las apps de terceros. No lee la memoria del
-      juego, no inyecta nada y nunca actúa por ti.
+      <b>👁️ No toca el juego</b><br>
+      Usa las interfaces locales del cliente y del juego: no lee la memoria del juego ni inyecta nada. En el cliente
+      solo cambia tus runas, tus hechizos y tus objetos de la tienda, y puedes apagarlo.
     </td>
     <td width="50%" valign="top">
       <b>✍️ Actualizaciones firmadas</b><br>
